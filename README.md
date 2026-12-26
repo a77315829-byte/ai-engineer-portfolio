@@ -40,7 +40,7 @@
 
 | 프로젝트 | 직접 맡은 일 | 확인하기 |
 |---|---|---|
-| [Revealed · 선호 기반 프롬프트](https://github.com/a77315829-byte/preference-prompt-tool) | 답변을 한 속성씩 비교해 개인 지침을 만들고, 다른 작업에 재사용하도록 구현했습니다. | [웹 데모](https://revealed.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/preference-prompt-tool/blob/master/engine/estimator.py#L37-L93) |
+| [Revealed · 선호 기반 프롬프트](https://github.com/a77315829-byte/preference-prompt-tool) | 시스템과 화면을 설계하고 문서 요약, 개인·팀 공간을 구현했습니다. 지침 비교는 공동 검증했습니다. | [웹 데모](https://revealed.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/preference-prompt-tool/blob/master/engine/estimator.py#L37-L93) |
 | [FLYHIGH · 드론 관제](https://github.com/a77315829-byte/flyhigh-drone-gcs) | 관제 프로그램을 단독 개발하고 복귀 후 예상 잔량이 부족하면 명령을 차단했습니다. | [모의 비행](https://project-lab.wjddn5829.chatgpt.site/#flight) · [코드](https://github.com/a77315829-byte/flyhigh-drone-gcs/blob/main/flyhigh_gcs.py#L3437-L3551) |
 | [MOLE · 화학 학습](https://github.com/a77315829-byte/MOLE) | 8인 팀에서 Unity 논문 검색·초록 조회와 공통 화면을 개발했습니다. | [웹 데모](https://mole.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/MOLE/blob/main/MOLE_UNITY/Assets/Jungwoo/Jungwoo_Scripts/PaperFetcher.cs#L154-L245) |
 | [SoccerMirrorGame · 3대3 축구](https://github.com/a77315829-byte/SoccerMirrorGame) | Unity 예제를 혼자 확장해 AI와 사람의 입력을 분리하고 경기 상태를 동기화했습니다. | [웹 경기](https://project-lab.wjddn5829.chatgpt.site/#soccer) · [코드](https://github.com/a77315829-byte/SoccerMirrorGame/blob/main/Assets/ML-Agents/Examples/Soccer/Scripts/ADD/NetPlayerInput.cs) |
