@@ -1,10 +1,20 @@
-# Answerable · AI 모의면접
+# 09 · Answerable · AI 모의면접
 
 **팀장으로 서비스 전체를 기획하고, 지원자의 답변에 따라 꼬리질문을 선택하는 면접 모듈을 개발했습니다.**
 
-SUMTECH Hackathon 2026 · 2026.10.29 – 10.30 · **20팀 중 5위, 우수상(AI·SW중심대학협의회장상)**
+SUMTECH Hackathon 2026 · 2026.10.29 – 10.30 · **20팀 중 4위, 우수상(AI·SW중심대학협의회장상)**
 
-[팀 저장소](https://github.com/tgYun783/T-1Project) · [면접 모듈](https://github.com/tgYun783/T-1Project/tree/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine) · [전체 포트폴리오](../../README.md)
+[데모 열기](https://answerable.wjddn5829.chatgpt.site/) · [개인 포크](https://github.com/a77315829-byte/Answerable) · [팀 저장소](https://github.com/tgYun783/T-1Project) · [면접 모듈](https://github.com/tgYun783/T-1Project/tree/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine) · [전체 포트폴리오](../../README.md)
+
+## 데모에서 확인할 수 있는 것
+
+첫 화면의 **처음이라면 튜토리얼**에서 경험 정리부터 면접 결과 확인까지 8단계로 살펴볼 수 있습니다.
+
+1. 가상 자소서를 선택해 면접을 시작합니다.
+2. “팀과 같이 프로젝트를 진행했습니다”라고 답한 뒤, 본인 기여를 묻는 질문에 예시 답변을 넣어 보세요. 다음 질문은 결과를 검증한 방법으로 이어집니다.
+3. 면접 결과에서 수정 제안을 선택하고 자소서에 반영된 문장을 확인합니다.
+
+팀의 경험 정리·자소서 작성·제출 전 점검 화면에 포트폴리오용 면접 화면을 추가했습니다. 원본 면접 모듈을 브라우저에서 실행하고 AI 응답은 규칙으로 재현합니다. 실제 계정이나 서버 DB에 연결하지 않습니다. 가상 자료로만 체험해 주세요.
 
 ## 어떤 문제를 풀었나
 

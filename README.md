@@ -4,7 +4,7 @@
 
 주문 메일로 엑셀 견적 초안을 만드는 초기 도구를 단독 개발했습니다. 투자 학습 서비스에서는 매매 판단을 다섯 투자자 유형의 의견과 비교하는 화면과 API를 만들었습니다.
 
-[포트폴리오 PDF · 13쪽](docs/portfolio/jeongwoo-yoon-ai-portfolio.pdf) · [GitHub](https://github.com/a77315829-byte) · [이메일](mailto:wjddn010108@naver.com)  
+[포트폴리오 PDF · 14쪽](docs/portfolio/jeongwoo-yoon-ai-portfolio.pdf) · [GitHub](https://github.com/a77315829-byte) · [이메일](mailto:wjddn010108@naver.com)  
 신한대학교 소프트웨어융합학과 · 2027년 2월 졸업 예정
 
 ## 대표 프로젝트
@@ -50,13 +50,13 @@
 
 웹에서는 가상 데이터와 준비한 예시를 사용합니다. 축구와 드론은 브라우저용 모의 환경이며 두 경진대회는 예시와 제출 결과를 구분해 설명합니다.
 
-## [Answerable · AI 모의면접 (SUMTECH Hackathon)](docs/portfolio/answerable.md)
+## [09 · Answerable · AI 모의면접 (SUMTECH Hackathon)](docs/portfolio/answerable.md)
 
 **팀장으로 서비스를 기획하고, 답변에 따라 꼬리질문을 이어 가거나 다음 주제로 넘어가는 AI 면접 모듈을 개발했습니다.**
 
-이미 설명한 내용은 다시 묻지 않고, AI 응답이 실패해도 다음 질문으로 진행하도록 했습니다. 팀은 **20팀 중 5위로 우수상**을 받았습니다.
+이미 설명한 내용은 다시 묻지 않고, AI 응답이 실패해도 다음 질문으로 진행하도록 했습니다. 팀은 **20팀 중 4위로 우수상**을 받았습니다.
 
-[담당 기능과 테스트 결과](docs/portfolio/answerable.md) · [꼬리질문 판단 코드](https://github.com/tgYun783/T-1Project/blob/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine/src/engine.ts#L670-L704) · [팀 저장소](https://github.com/tgYun783/T-1Project)
+[모의면접 데모](https://answerable.wjddn5829.chatgpt.site/) · [개인 포크](https://github.com/a77315829-byte/Answerable) · [담당 기능과 테스트 결과](docs/portfolio/answerable.md) · [꼬리질문 판단 코드](https://github.com/tgYun783/T-1Project/blob/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine/src/engine.ts#L670-L704) · [팀 저장소](https://github.com/tgYun783/T-1Project)
 
 ## 연구와 수상
 
