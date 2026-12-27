@@ -2,22 +2,23 @@
 
 **AI가 내놓은 결과를 사용자가 확인하고 판단할 수 있게 만듭니다.**
 
-인턴 때 주문 정보의 출처를 보여 주고 단가가 불확실하면 견적서 생성을 멈추는 초기 도구를 단독 개발했습니다. 투자 학습 서비스에서는 매매 판단을 다섯 투자자 유형의 의견과 비교하는 화면과 API를 만들었습니다.
+주문 메일로 엑셀 견적 초안을 만드는 초기 도구를 단독 개발했습니다. 투자 학습 서비스에서는 매매 판단을 다섯 투자자 유형의 의견과 비교하는 화면과 API를 만들었습니다.
 
 [포트폴리오 PDF · 13쪽](docs/portfolio/jeongwoo-yoon-ai-portfolio.pdf) · [GitHub](https://github.com/a77315829-byte) · [이메일](mailto:wjddn010108@naver.com)  
 신한대학교 소프트웨어융합학과 · 2027년 2월 졸업 예정
 
 ## 대표 프로젝트
 
-### [열린문디자인 · AI 견적 자동화 (인턴)](https://github.com/a77315829-byte/yullin-moon-design)
+### [열린문디자인 · AI 견적 자동화 (인턴)](https://github.com/a77315829-byte/yullinmoondesign_)
 
-**기업협력 인턴으로 초기 프로그램을 단독 개발하고, 이후 3인 팀에서 견적 수정 대화를 개선했습니다.**
+**주문 메일과 첨부파일로 엑셀 견적 초안을 만드는 초기 버전을 단독 개발했습니다.**
 
-- 주문 메일과 첨부에서 품목·규격·수량을 추출해 원문 출처를 표시했습니다. 금액은 단가표로 계산하고 조건이 부족하면 담당자 검토로 넘겼습니다.
-- 팀 버전에서는 앞서 정한 규격을 유지하면서 수량만 바꿀 수 있도록 이전 대화와 견적 정보를 연결했습니다. 사내 PC와 NAS로 공동 접속 환경도 구성했습니다.
-- 인턴 종료 후 가상 주문 20건으로 초기 버전을 검증했습니다. 수량 변경 후 이전 금액이 남는 문제 등을 보완해 통과 건수가 12건에서 20건으로 늘었습니다. [로컬 수정본 검증 기록](https://github.com/a77315829-byte/yullin-moon-design#검증-기록)
+- **초기 개발** — 품목·규격·수량의 출처를 표시하고, 필수값이 빠지거나 단가가 불확실하면 견적서 생성을 막았습니다. [검토 코드](https://github.com/a77315829-byte/yullin-moon-design/blob/main/backend/app/services/review_service.py#L86-L206)
+- **3인 팀 개발** — 업무 상담 화면과 API를 연결했습니다. 대화로 품목을 추가·교체·삭제해도 기존 엑셀에 이전 내역이 남던 문제를 해결했습니다. [수정 커밋](https://github.com/kimhonggyeong/OPENMOON_FRONT/commit/034fbb134158f528eb7ea7a0ffadf8bbc0263d90)
+- **사내 환경 구축** — 사내 PC와 NAS를 연결해 별도 서버 구매 없이 여러 직원이 함께 접속할 수 있게 했습니다.
+- **인턴 종료 후 검증** — 같은 가상 주문 20건에서 초기 버전은 12건, 로컬 수정본은 20건이 통과했습니다. [시험 조건과 결과](https://github.com/a77315829-byte/yullin-moon-design#검증-기록)
 
-[가상 주문으로 견적 만들기](https://openmoon-quote.wjddn5829.chatgpt.site/) · [필수값·단가 검증 코드](https://github.com/a77315829-byte/yullin-moon-design/blob/main/backend/app/services/review_service.py#L86-L166) · [팀 버전의 대화 요약](https://github.com/a77315829-byte/yullinmoondesign_/blob/main/backend/app/services/conversation_summary_service.py#L101)
+[가상 주문으로 견적 만들기](https://openmoon-quote.wjddn5829.chatgpt.site/) · [초기 단독 개발](https://github.com/a77315829-byte/yullin-moon-design) · [팀 버전과 담당 기능](https://github.com/a77315829-byte/yullinmoondesign_)
 
 ### [ANTITUDE · 투자 판단 학습](https://github.com/a77315829-byte/Capstone-ver0.1)
 
@@ -49,9 +50,17 @@
 
 웹에서는 가상 데이터와 준비한 예시를 사용합니다. 축구와 드론은 브라우저용 모의 환경이며 두 경진대회는 예시와 제출 결과를 구분해 설명합니다.
 
+## [Answerable · AI 모의면접 (SUMTECH Hackathon)](docs/portfolio/answerable.md)
+
+**팀장으로 서비스를 기획하고, 답변에 따라 꼬리질문을 이어 가거나 다음 주제로 넘어가는 AI 면접 모듈을 개발했습니다.**
+
+이미 설명한 내용은 다시 묻지 않고, AI 응답이 실패해도 다음 질문으로 진행하도록 했습니다. 팀은 **20팀 중 5위로 우수상**을 받았습니다.
+
+[담당 기능과 테스트 결과](docs/portfolio/answerable.md) · [꼬리질문 판단 코드](https://github.com/tgYun783/T-1Project/blob/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine/src/engine.ts#L670-L704) · [팀 저장소](https://github.com/tgYun783/T-1Project)
+
 ## 연구와 수상
 
-- **SUMTECH Hackathon 우수상** · [Answerable](https://github.com/tgYun783/T-1Project) 팀장으로 AI 면접 서비스를 기획하고 답변에 이어지는 꼬리질문을 개발했습니다. 20팀 중 5위에 올랐습니다.
+- **SUMTECH Hackathon 우수상** · AI·SW중심대학협의회장상 · [Answerable](docs/portfolio/answerable.md) · 2026.10.30
 - **SW Start-Up Festa 총장상** · 전역자금 플래너 기획과 웹 개발, 발표를 맡았습니다.
 - **PlatCon-26 최우수논문상** · 투자 판단 평가 연구 RAISE에 제2저자로 참여했습니다.
 - **신한대학교 창업경진대회 금상** · MOLE 팀이 수상했습니다.
