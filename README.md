@@ -15,6 +15,7 @@
 
 - 주문 메일과 첨부에서 품목·규격·수량을 추출해 원문 출처를 표시했습니다. 금액은 단가표로 계산하고 조건이 부족하면 담당자 검토로 넘겼습니다.
 - 팀 버전에서는 앞서 정한 규격을 유지하면서 수량만 바꿀 수 있도록 이전 대화와 견적 정보를 연결했습니다. 사내 PC와 NAS로 공동 접속 환경도 구성했습니다.
+- 인턴 종료 후 가상 주문 20건으로 초기 버전을 검증했습니다. 수량 변경 후 이전 금액이 남는 문제 등을 보완해 통과 건수가 12건에서 20건으로 늘었습니다. [로컬 수정본 검증 기록](https://github.com/a77315829-byte/yullin-moon-design#검증-기록)
 
 [가상 주문으로 견적 만들기](https://openmoon-quote.wjddn5829.chatgpt.site/) · [필수값·단가 검증 코드](https://github.com/a77315829-byte/yullin-moon-design/blob/main/backend/app/services/review_service.py#L86-L166) · [팀 버전의 대화 요약](https://github.com/a77315829-byte/yullinmoondesign_/blob/main/backend/app/services/conversation_summary_service.py#L101)
 
