@@ -9,7 +9,16 @@
 
 ## 대표 프로젝트
 
-### [열린문디자인 · AI 견적 자동화 (인턴)](https://github.com/a77315829-byte/yullinmoondesign_)
+### [01 · ANTITUDE · 투자 판단 학습](https://github.com/a77315829-byte/Capstone-ver0.1)
+
+**5인 팀장으로 학습 과정을 설계하고, 매매 판단을 입력해 결과를 비교하는 웹 화면과 API를 개발했습니다.**
+
+- 팀원의 분석 모듈을 연결해 사용자가 자신의 판단과 다섯 투자자 유형의 의견을 비교할 수 있게 했습니다.
+- 시나리오에서는 정해진 기준으로 점수를 계산하고 AI가 해설을 작성합니다. 관련 연구 RAISE에 제2저자로 참여해 PlatCon-26 최우수논문상을 받았습니다.
+
+[가상 시세로 투자 비중 바꿔 보기](https://antitude.wjddn5829.chatgpt.site/) · [판단 비교 API 연동](https://github.com/a77315829-byte/Capstone-ver0.1/blob/main/app/src/services/judgment.service.ts) · [초기 실험](https://github.com/a77315829-byte/Capstone-demo) · [전역자금 플래너](https://github.com/a77315829-byte/antitude-defense)
+
+### [02 · 열린문디자인 · AI 견적 자동화 (인턴)](https://github.com/a77315829-byte/yullinmoondesign_)
 
 **주문 메일과 첨부파일로 엑셀 견적 초안을 만드는 초기 버전을 단독 개발했습니다.**
 
@@ -20,16 +29,17 @@
 
 [가상 주문으로 견적 만들기](https://openmoon-quote.wjddn5829.chatgpt.site/) · [초기 단독 개발](https://github.com/a77315829-byte/yullin-moon-design) · [팀 버전과 담당 기능](https://github.com/a77315829-byte/yullinmoondesign_)
 
-### [ANTITUDE · 투자 판단 학습](https://github.com/a77315829-byte/Capstone-ver0.1)
+### [03 · Answerable · AI 모의면접 (SUMTECH Hackathon)](docs/portfolio/answerable.md)
 
-**5인 팀장으로 학습 과정을 설계하고, 매매 판단을 입력해 결과를 비교하는 웹 화면과 API를 개발했습니다.**
+**팀장으로 서비스를 기획하고, 답변에 따라 꼬리질문을 이어 가거나 다음 주제로 넘어가는 AI 면접 모듈을 개발했습니다.**
 
-- 팀원의 분석 모듈을 연결해 사용자가 자신의 판단과 다섯 투자자 유형의 의견을 비교할 수 있게 했습니다.
-- 시나리오에서는 정해진 기준으로 점수를 계산하고 AI가 해설을 작성합니다. 관련 연구 RAISE에 제2저자로 참여해 PlatCon-26 최우수논문상을 받았습니다.
+이미 설명한 내용은 다시 묻지 않고, AI 응답이 실패해도 다음 질문으로 진행하도록 했습니다. 팀은 **20팀 중 4위로 우수상**을 받았습니다.
 
-[가상 시세로 투자 비중 바꿔 보기](https://antitude.wjddn5829.chatgpt.site/) · [판단 비교 API 연동](https://github.com/a77315829-byte/Capstone-ver0.1/blob/main/app/src/services/judgment.service.ts) · [초기 실험](https://github.com/a77315829-byte/Capstone-demo) · [전역자금 플래너](https://github.com/a77315829-byte/antitude-defense)
+[모의면접 데모](https://answerable.wjddn5829.chatgpt.site/) · [개인 포크](https://github.com/a77315829-byte/Answerable) · [담당 기능과 테스트 결과](docs/portfolio/answerable.md) · [꼬리질문 판단 코드](https://github.com/tgYun783/T-1Project/blob/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine/src/engine.ts#L670-L704) · [팀 저장소](https://github.com/tgYun783/T-1Project)
 
-### [코딩 AI의 다음 행동 예측 · DACON](https://github.com/a77315829-byte/AI-Agent-Action-Prediction)
+## 모델 개발·서비스·시뮬레이션
+
+### [04 · 코딩 AI의 다음 행동 예측 · DACON](https://github.com/a77315829-byte/AI-Agent-Action-Prediction)
 
 **5인 팀장으로 작업 이력 7만 건에서 다음 행동 14종을 예측하는 모델을 개발하고 최종 제출 모델을 선정했습니다.**
 
@@ -38,25 +48,15 @@
 
 [오류 수정 예시로 이해하기](https://project-lab.wjddn5829.chatgpt.site/#agent) · [제출 점수와 보정 실험](https://github.com/a77315829-byte/AI-Agent-Action-Prediction/blob/main/docs/RESULT_REPORT.md#L84-L123) · [검증에서 제외한 실험](https://github.com/a77315829-byte/AI-Agent-Action-Prediction/blob/main/docs/INVALID_EXPERIMENTS.md)
 
-## 다른 프로젝트
-
 | 프로젝트 | 직접 맡은 일 | 확인하기 |
 |---|---|---|
-| [Revealed · 선호 기반 프롬프트](https://github.com/a77315829-byte/preference-prompt-tool) | 시스템과 화면을 설계하고 문서 요약, 개인·팀 공간을 구현했습니다. 지침 비교는 공동 검증했습니다. | [웹 데모](https://revealed.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/preference-prompt-tool/blob/master/engine/estimator.py#L37-L93) |
-| [FLYHIGH · 드론 관제](https://github.com/a77315829-byte/flyhigh-drone-gcs) | 관제 프로그램을 단독 개발하고 복귀 후 예상 잔량이 부족하면 명령을 차단했습니다. | [모의 비행](https://project-lab.wjddn5829.chatgpt.site/#flight) · [코드](https://github.com/a77315829-byte/flyhigh-drone-gcs/blob/main/flyhigh_gcs.py#L3437-L3551) |
-| [MOLE · 화학 학습](https://github.com/a77315829-byte/MOLE) | 8인 팀에서 Unity 논문 검색·초록 조회와 공통 화면을 개발했습니다. | [웹 데모](https://mole.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/MOLE/blob/main/MOLE_UNITY/Assets/Jungwoo/Jungwoo_Scripts/PaperFetcher.cs#L154-L245) |
-| [SoccerMirrorGame · 3대3 축구](https://github.com/a77315829-byte/SoccerMirrorGame) | Unity 예제를 혼자 확장해 AI와 사람의 입력을 분리하고 경기 상태를 동기화했습니다. | [웹 경기](https://project-lab.wjddn5829.chatgpt.site/#soccer) · [코드](https://github.com/a77315829-byte/SoccerMirrorGame/blob/main/Assets/ML-Agents/Examples/Soccer/Scripts/ADD/NetPlayerInput.cs) |
-| [AI 생성 텍스트 판별](https://github.com/a77315829-byte/AI-Generated-Text-Detection) | 원문과 교정문을 짝짓고 GPU 4개에 추론 작업을 나눠 문단 ID순으로 결과를 합쳤습니다. | [사례 해설](https://project-lab.wjddn5829.chatgpt.site/#text) · [코드](https://github.com/a77315829-byte/AI-Generated-Text-Detection/blob/main/split_and_run.py) |
+| [05 · Revealed · 선호 기반 프롬프트](https://github.com/a77315829-byte/preference-prompt-tool) | 시스템과 화면을 설계하고 문서 요약, 개인·팀 공간을 구현했습니다. 지침 비교는 공동 검증했습니다. | [웹 데모](https://revealed.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/preference-prompt-tool/blob/master/engine/estimator.py#L37-L93) |
+| [06 · SoccerMirrorGame · 3대3 축구](https://github.com/a77315829-byte/SoccerMirrorGame) | Unity 예제를 혼자 확장해 AI와 사람의 입력을 분리하고 경기 상태를 동기화했습니다. | [웹 경기](https://project-lab.wjddn5829.chatgpt.site/#soccer) · [코드](https://github.com/a77315829-byte/SoccerMirrorGame/blob/main/Assets/ML-Agents/Examples/Soccer/Scripts/ADD/NetPlayerInput.cs) |
+| [07 · MOLE · 화학 학습](https://github.com/a77315829-byte/MOLE) | 8인 팀에서 Unity 논문 검색·초록 조회와 공통 화면을 개발했습니다. | [웹 데모](https://mole.wjddn5829.chatgpt.site/) · [코드](https://github.com/a77315829-byte/MOLE/blob/main/MOLE_UNITY/Assets/Jungwoo/Jungwoo_Scripts/PaperFetcher.cs#L154-L245) |
+| [08 · FLYHIGH · 드론 관제](https://github.com/a77315829-byte/flyhigh-drone-gcs) | 관제 프로그램을 단독 개발하고 복귀 후 예상 잔량이 부족하면 명령을 차단했습니다. | [모의 비행](https://project-lab.wjddn5829.chatgpt.site/#flight) · [코드](https://github.com/a77315829-byte/flyhigh-drone-gcs/blob/main/flyhigh_gcs.py#L3437-L3551) |
+| [09 · AI 생성 텍스트 판별](https://github.com/a77315829-byte/AI-Generated-Text-Detection) | 원문과 교정문을 짝짓고 GPU 4개에 추론 작업을 나눠 문단 ID순으로 결과를 합쳤습니다. | [사례 해설](https://project-lab.wjddn5829.chatgpt.site/#text) · [코드](https://github.com/a77315829-byte/AI-Generated-Text-Detection/blob/main/split_and_run.py) |
 
 웹에서는 가상 데이터와 준비한 예시를 사용합니다. 축구와 드론은 브라우저용 모의 환경이며 두 경진대회는 예시와 제출 결과를 구분해 설명합니다.
-
-## [09 · Answerable · AI 모의면접 (SUMTECH Hackathon)](docs/portfolio/answerable.md)
-
-**팀장으로 서비스를 기획하고, 답변에 따라 꼬리질문을 이어 가거나 다음 주제로 넘어가는 AI 면접 모듈을 개발했습니다.**
-
-이미 설명한 내용은 다시 묻지 않고, AI 응답이 실패해도 다음 질문으로 진행하도록 했습니다. 팀은 **20팀 중 4위로 우수상**을 받았습니다.
-
-[모의면접 데모](https://answerable.wjddn5829.chatgpt.site/) · [개인 포크](https://github.com/a77315829-byte/Answerable) · [담당 기능과 테스트 결과](docs/portfolio/answerable.md) · [꼬리질문 판단 코드](https://github.com/tgYun783/T-1Project/blob/6cf8b2ba6dbe920a95bdc44f324abe23e4b962a9/interview-engine/src/engine.ts#L670-L704) · [팀 저장소](https://github.com/tgYun783/T-1Project)
 
 ## 연구와 수상
 
