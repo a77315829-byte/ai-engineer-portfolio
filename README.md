@@ -4,7 +4,7 @@
 
 주문 메일로 엑셀 견적 초안을 만드는 초기 도구를 단독 개발했습니다. 투자 학습 서비스에서는 매매 판단을 다섯 투자자 유형의 의견과 비교하는 화면과 API를 만들었습니다.
 
-[포트폴리오 PDF · 14쪽](docs/portfolio/jeongwoo-yoon-ai-portfolio.pdf) · [GitHub](https://github.com/a77315829-byte) · [이메일](mailto:wjddn010108@naver.com)  
+[포트폴리오 PDF · 13쪽](docs/portfolio/jeongwoo-yoon-ai-portfolio.pdf) · [GitHub](https://github.com/a77315829-byte) · [이메일](mailto:wjddn010108@naver.com)  
 신한대학교 소프트웨어융합학과 · 2027년 2월 졸업 예정
 
 ## 대표 프로젝트
