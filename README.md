@@ -9,7 +9,7 @@
 
 ## 대표 프로젝트
 
-### [OPENMOON · AI 견적 자동화](https://github.com/a77315829-byte/yullin-moon-design)
+### [열린문디자인 · AI 견적 자동화 (인턴)](https://github.com/a77315829-byte/yullin-moon-design)
 
 **기업협력 인턴으로 초기 프로그램을 단독 개발하고, 이후 3인 팀에서 견적 수정 대화를 개선했습니다.**
 
